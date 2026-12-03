@@ -1,0 +1,1 @@
+This project keeps the first queue example intentionally small. Follow the manual experiments in the root README to test a job with a real database queue and a real worker process. Queue::fake() tests are useful later, but they do not demonstrate the separate worker process.
